@@ -24,11 +24,11 @@ Help! is a yelp clone
 * The review form should be easy to find and fill out
 * The review should be saved successfully after it is submitted
 * The review should be visible on the product's page for other customers to see
-## As a website administrator, I want to be able to moderate reviews to ensure that they are accurate and relevant, and to prevent spam or inappropriate 
- content from being posted.
-* There should be a way for the administrator to view and approve/reject submitted reviews
-* The administrator should be able to view a list of all submitted reviews
-* The administrator should be able to see the details of each review (such as the name of the reviewer, the product reviewed, and the content of the review)
+## As a user, I want to be able to post my business on the website so that potential customers can find and review it.
+* The user must provide their business name, address, and phone number.
+* The user must provide a description of their business, including the products or services they offer.
+* The user must select a category for their business, such as "restaurant" or "hair salon."
+* The user must upload at least one image of their business.
 
 # Database Schema
 ![image](https://user-images.githubusercontent.com/105088469/208756836-c5cddb6a-7ed2-4aa1-a744-616a3ea8328f.png)
@@ -39,14 +39,19 @@ Help! is a yelp clone
 ## Reviews
 * logged in users will be able to rate and review businesses
 * users will be able to view all of the ratings for a place.
+* users that are not logged in will be able to see reviews, but will be prompted to sign in when they attempt to add a review
+* all users will be able to see reviews and the business will display the average review rating.
 
 ## Businesses 
 * Owners will be able to place their business on yelp to be reviewed
 * users will be able to see all of the businesses
+* all users able be able to see the business and its average rating from users
 
 ## Comments
 * logged in users will be able to leave comments on reviews
 * all users will be able to see comments left on reviews
+* users that are not logged in will be able to see comments, but will be prompted to sign in when they attempt to add a comment
+
 
 # Future features
 
@@ -56,4 +61,20 @@ Help! is a yelp clone
 
 
 # Wireframes
+
+### styling choices 
+* Font Family: "Sans-Serif"
+#### Buttons
+* Font Color: #2E1B49
+* Background Color: #4A61A4
+#### Login/Sign Up Form
+* Background Color: #489BCF
+
+## Splash page wireframe
 ![image](https://user-images.githubusercontent.com/105088469/208763191-c278031a-a587-4ad5-88c7-88337d7aa9c4.png)
+
+## Create review wireframe
+![image](https://user-images.githubusercontent.com/105088469/208769065-2b4f1f15-69d3-4544-ae28-049e7df27000.png)
+
+## Add business/shop wireframe
+![image](https://user-images.githubusercontent.com/105088469/208770914-088a813a-e865-44d7-8b5b-df63e1f51423.png)
