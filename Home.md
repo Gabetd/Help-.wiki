@@ -56,9 +56,12 @@ Help! is a yelp clone
 # Future features
 
 ## Likes/dislikes
+* users can see total likes and dislikes, but likes/dislikes remain anonymous
+* user must be logged in to add likes/dislikes
 
 ## User Profile page
-
+* Users will be able to view other peoples profile page.
+* Users will be able to add a biography page and other details they want.
 
 # Wireframes
 
