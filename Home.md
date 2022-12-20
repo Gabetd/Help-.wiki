@@ -34,7 +34,7 @@ Help! is a yelp clone
 ![image](https://user-images.githubusercontent.com/105088469/208756836-c5cddb6a-7ed2-4aa1-a744-616a3ea8328f.png)
 
 
-# Features
+# MVP Feature List
 
 ## Reviews
 * logged in users will be able to rate and review businesses
@@ -47,3 +47,9 @@ Help! is a yelp clone
 ## Comments
 * logged in users will be able to leave comments on reviews
 * all users will be able to see comments left on reviews
+
+# Future features
+
+## Likes/dislikes
+
+## User Profile page
